@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Soil Management | FMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar">
+        <h2>FMS</h2>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="crop.html">Crop Management</a></li>
+                <li><a href="soil.html" class="active">Soil Management</a></li>
+                <li><a href="inventory.html">Inventory Management</a></li>
+                <li><a href="price.html">Price Prediction</a></li>
+                <li><a href="reports.html">Reports</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- ===== Main Content ===== -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <h1>Soil Management</h1>
+            <p>Soil Classification and Advisory using Clustering</p>
+        </header>
+
+        <!-- ===== Input Section ===== -->
+        <section class="form-section">
+            <h2>Soil Input Details</h2>
+
+            <form id="soilForm">
+
+                <div class="form-group">
+                    <label>Soil Type</label>
+                    <select id="soilType" required>
+                        <option value="">Select soil type</option>
+                        <option>Loamy</option>
+                        <option>Clay</option>
+                        <option>Sandy</option>
+                        <option>Black</option>
+                        <option>Red</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Soil pH</label>
+                    <input type="number" step="0.1" id="soilPH" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Nitrogen (N)</label>
+                    <input type="number" id="nitrogen" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phosphorus (P)</label>
+                    <input type="number" id="phosphorus" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Potassium (K)</label>
+                    <input type="number" id="potassium" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Soil Moisture (%)</label>
+                    <input type="number" step="0.1" id="moisture" required>
+                </div>
+
+                <button type="submit">Analyze Soil</button>
+            </form>
+        </section>
+
+        <!-- ===== OUTPUT SECTION ===== -->
+        <section class="output-section">
+            <h2>Soil Analysis Result</h2>
+
+            <!-- ===== Section 1: Soil Classification ===== -->
+            <div class="output-box">
+                <h3>1. Soil Classification</h3>
+                <p>
+                    <strong>Soil Cluster:</strong>
+                    <span id="soilCluster">--</span>
+                </p>
+                <p>
+                    <strong>Soil Health Score:</strong>
+                    <span id="soilHealth">--</span>
+                </p>
+            </div>
+
+            <!-- ===== Section 2: Soil Advisory ===== -->
+            <!-- ===== Section 2: Soil Advisory ===== -->
+        <div class="output-box">
+            <h3>2. Soil Advisory</h3>
+
+            <p>
+                <strong>Recommended Fertilizer:</strong>
+                <span id="fertilizerName">--</span>
+            </p>
+
+            <p>
+                <strong>Application Method:</strong>
+                <span id="fertilizerMethod">--</span>
+            </p>
+
+            <p>
+                <strong>Application Timing:</strong>
+                <span id="fertilizerTiming">--</span>
+            </p>
+
+            <p>
+                <strong>Stop / Caution:</strong>
+                <span id="fertilizerStop">--</span>
+            </p>
+
+            <p>
+                <strong>Soil Improvement Advice:</strong>
+                <span id="soilImprovement">--</span>
+            </p>
+        </div>
+
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="js/dummy_data.js"></script>
+    <script src="js/ui.js"></script>
+
+
+</body>
+</html>

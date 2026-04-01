@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Farm Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Sidebar Navigation ===== -->
+    <aside class="sidebar">
+        <h2>FMS</h2>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="crop.html">Crop Management</a></li>
+                <li><a href="soil.html">Soil Management</a></li>
+                <li><a href="inventory.html">Inventory Management</a></li>
+                <li><a href="price.html">Price Prediction</a></li>
+                <li><a href="reports.html">Reports</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- ===== Main Content ===== -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <p>Overview of Farm Activities and Predictions</p>
+        </header>
+
+        <!-- Summary Cards -->
+        <section class="cards">
+            <div class="card">
+                <h3>Crop Yield</h3>
+                <p id="yieldValue">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Soil Status</h3>
+                <p id="soilStatus">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Inventory Alert</h3>
+                <p id="inventoryAlert">--</p>
+            </div>
+
+            <div class="card">
+                <h3>Market Price</h3>
+                <p id="marketPrice">--</p>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts">
+            <h2>Analytics Overview</h2>
+            <div class="chart-box">
+                <p>Yield Prediction Chart (placeholder)</p>
+            </div>
+            <div class="chart-box">
+                <p>Price Trend Chart (placeholder)</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="js/dummy_data.js"></script>
+    <script src="js/ui.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# ML Models
+*.pkl
+
+# Datasets
+*.csv
+
+# Java
+*.class
+*.jar
+backend/bin/
+
+# Virtual env
+venv/
+.venv/
+
+# Others
+.env

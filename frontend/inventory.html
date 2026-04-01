@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Management | FMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Sidebar ===== -->
+<aside class="sidebar">
+    <h2>FMS</h2>
+    <nav>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="crop.html">Crop Management</a></li>
+            <li><a href="soil.html">Soil Management</a></li>
+            <li><a href="inventory.html" class="active">Inventory Management</a></li>
+            <li><a href="price.html">Price Prediction</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </nav>
+</aside>
+
+<!-- ===== Main Content ===== -->
+<main class="main-content">
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Inventory Management</h1>
+        <p>Manage consumables, forecast requirements, and get tools & machinery advisory</p>
+    </header>
+
+    <!-- ===== INPUT SECTION ===== -->
+    <section class="card">
+        <h2>Input Details</h2>
+
+        <!-- Consumable Inventory Inputs -->
+        <h3>Consumable Inventory Information</h3>
+
+        <div class="form-group">
+            <label>Item Type</label>
+            <select id="itemType">
+                <option value="">Select</option>
+                <option value="seed">Seed</option>
+                <option value="fertilizer">Fertilizer</option>
+                <option value="pesticide">Pesticide</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Item Name</label>
+            <input type="text" id="itemName" placeholder="e.g. Urea, Wheat Seed">
+        </div>
+
+        <div class="form-group">
+            <label>Current Stock Quantity (kg / units)</label>
+            <input type="number" id="currentStock">
+        </div>
+
+        <div class="form-group">
+            <label>Average Usage (per week)</label>
+            <input type="number" id="avgUsage">
+        </div>
+
+        <!-- Crop & Area Info -->
+        <h3>Crop & Field Information</h3>
+
+        <div class="form-group">
+            <label>Crop Name</label>
+            <input type="text" id="inventoryCropName" placeholder="e.g. Rice">
+        </div>
+
+        <div class="form-group">
+            <label>Area Under Cultivation (hectares)</label>
+            <input type="number" step="0.1" id="inventoryArea">
+        </div>
+
+        <form id="inventoryForm">
+    ...
+    <button type="submit" class="btn-primary">Generate Inventory Analysis</button>
+</form>
+
+    </section>
+
+    <!-- ===== OUTPUT SECTION ===== -->
+    <section class="card">
+        <h2>Inventory Analysis & Advisory</h2>
+
+        <!-- Section 1 -->
+        <div class="output-box">
+            <h3>1. Inventory Forecast (ARIMA)</h3>
+            <p><strong>Predicted Requirement:</strong> <span id="predictedRequirement">--</span></p>
+            <p><strong>Expected Shortage Date:</strong> <span id="shortageDate">--</span></p>
+            <p><strong>Recommendation:</strong> <span id="reorderAdvice">--</span></p>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="output-box">
+            <h3>2. Consumable Usage Advisory</h3>
+            <p><strong>Required Quantity:</strong> <span id="requiredQuantity">--</span></p>
+            <p><strong>Application Schedule:</strong> <span id="applicationSchedule">--</span></p>
+            <p><strong>Usage Method:</strong> <span id="usageMethod">--</span></p>
+            <p><strong>Stop / Caution:</strong> <span id="usageStop">--</span></p>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="output-box">
+            <h3>3. Tools & Machinery Advisory</h3>
+
+            <p><strong>Field Preparation Tools:</strong>
+                <span id="fieldPrepTools">--</span>
+            </p>
+
+            <p><strong>Sowing Tools:</strong>
+                <span id="sowingTools">--</span>
+            </p>
+
+            <p><strong>Irrigation Tools:</strong>
+                <span id="irrigationTools">--</span>
+            </p>
+
+            <p><strong>Crop Management Tools:</strong>
+                <span id="cropManagementTools">--</span>
+            </p>
+
+            <p><strong>Harvesting Tools:</strong>
+                <span id="harvestingTools">--</span>
+            </p>
+
+            <p><strong>Machinery Notes:</strong>
+                <span id="machineryNotes">--</span>
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- JS -->
+
+<script src="js/dummy_data.js"></script>
+<script src="js/ui.js"></script>
+
+</body>
+</html>

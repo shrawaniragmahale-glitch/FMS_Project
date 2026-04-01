@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crop Management | FMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Sidebar ===== -->
+    <aside class="sidebar">
+        <h2>FMS</h2>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="crop.html" class="active">Crop Management</a></li>
+                <li><a href="soil.html">Soil Management</a></li>
+                <li><a href="inventory.html">Inventory Management</a></li>
+                <li><a href="price.html">Price Prediction</a></li>
+                <li><a href="reports.html">Reports</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- ===== Main Content ===== -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <h1>Crop Management</h1>
+            <p>Yield Prediction and Crop Advisory System</p>
+        </header>
+
+        <!-- ===== Input Section ===== -->
+        <section class="form-section">
+            <h2>Crop Input Details</h2>
+
+            <form id="cropForm">
+
+                <div class="form-group">
+                    <label>Crop Name</label>
+                    <input type="text" id="cropName" placeholder="e.g. Wheat" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Soil Type</label>
+                    <select id="soilType" required>
+                        <option value="">Select soil type</option>
+                        <option>Loamy</option>
+                        <option>Clay</option>
+                        <option>Sandy</option>
+                        <option>Black</option>
+                        <option>Red</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Average Temperature (°C)</label>
+                    <input type="number" step="0.1" id="temperature" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Rainfall (mm)</label>
+                    <input type="number" step="0.1" id="rainfall" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Seed Quantity (kg/hectare)</label>
+                    <input type="number" step="0.1" id="seedQuantity">
+                </div>
+
+                <div class="form-group">
+                    <label>Area Under Cultivation (hectares)</label>
+                    <input type="number" step="0.1" id="area" required>
+                </div>
+
+                <button type="submit">Generate Results</button>
+            </form>
+        </section>
+
+        <!-- ===== OUTPUT SECTION ===== -->
+        <section class="output-section">
+            <h2>Results</h2>
+
+            <!-- ===== Section 1: Yield Prediction ===== -->
+            <div class="output-box">
+                <h3>1. Crop Yield Prediction</h3>
+                <p>
+                    <strong>Predicted Yield:</strong>
+                    <span id="predictedYield">--</span>
+                </p>
+                <p>
+                    <strong>Expected Total Production:</strong>
+                    <span id="totalProduction">--</span>
+                </p>
+            </div>
+
+            <!-- ===== Section 2: Crop Advisory ===== -->
+            <div class="output-box">
+                <h3>2. Crop Advisory</h3>
+
+                <p>
+                    <strong>Crop Duration:</strong>
+                    <span id="cropDuration">--</span>
+                </p>
+
+                <p>
+                    <strong>Irrigation Schedule:</strong>
+                    <span id="irrigationAdvice">--</span>
+                </p>
+
+                <p>
+                    <strong>Fertilizer Recommendation:</strong>
+                    <span id="fertilizerAdvice">--</span>
+                </p>
+
+                <p>
+                    <strong>General Advisory:</strong>
+                    <span id="generalAdvice">--</span>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="js/dummy_data.js"></script>
+    <script src="js/ui.js"></script>
+
+
+</body>
+</html>

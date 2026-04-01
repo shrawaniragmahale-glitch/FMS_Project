@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Price Prediction | FMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Sidebar ===== -->
+<aside class="sidebar">
+    <h2>FMS</h2>
+    <nav>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="crop.html">Crop Management</a></li>
+            <li><a href="soil.html">Soil Management</a></li>
+            <li><a href="inventory.html">Inventory Management</a></li>
+            <li><a href="price.html" class="active">Price Prediction</a></li>
+            <li><a href="reports.html">Reports</a></li>
+        </ul>
+    </nav>
+</aside>
+
+<!-- ===== Main Content ===== -->
+<main class="main-content">
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Market Price Analysis & Prediction</h1>
+        <p>Short-term price forecast and long-term market insights for better crop decisions</p>
+    </header>
+
+    <!-- ===== INPUT SECTION ===== -->
+    <section class="card">
+    <h2>Market Selection</h2>
+
+    <form id="priceForm">
+        <div class="form-group">
+    <label>Commodity / Crop Name</label>
+    <select id="priceCropName" required>
+        <option value="">Select crop</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label>State</label>
+    <select id="stateName" required>
+        <option value="">Select state</option>
+    </select>
+</div>
+
+        <div class="form-group">
+    <label>Market</label>
+    <select id="marketName">
+        <option value="">Select market</option>
+    </select>
+</div>
+
+        <div class="form-group">
+            <label>Year</label>
+            <input type="number" id="priceYear" placeholder="e.g. 2024" required>
+        </div>
+
+        <div class="form-group">
+            <label>Month</label>
+            <input type="number" id="priceMonth" min="1" max="12" placeholder="1 to 12" required>
+        </div>
+
+        <button type="submit" class="btn-primary">Analyze Market Price</button>
+    </form>
+</section>
+    <!-- ===== OUTPUT SECTION ===== -->
+    <section class="card">
+        <h2>Price Forecast & Advisory</h2>
+
+        <!-- Section 1 -->
+        <div class="output-box">
+            <h3>1. Short-Term Price Prediction (Next 7 Days)</h3>
+            <p><strong>Predicted Average Price:</strong>
+                <span id="predicted7DayPrice">--</span>
+            </p>
+            <p><strong>Trend Direction:</strong>
+                <span id="shortTermTrend">--</span>
+            </p>
+            <p><strong>Selling Advice:</strong>
+                <span id="sellingAdvice">--</span>
+            </p>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="output-box">
+            <h3>2. Medium-Term Price Outlook</h3>
+            <p><strong>Next 30 Days Average Price:</strong>
+                <span id="price30Days">--</span>
+            </p>
+            <p><strong>Next 60 Days Average Price:</strong>
+                <span id="price60Days">--</span>
+            </p>
+            <p><strong>Next 90 Days Average Price:</strong>
+                <span id="price90Days">--</span>
+            </p>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="output-box">
+            <h3>3. Seasonal Price Trend Analysis</h3>
+            <p><strong>High Price Season:</strong>
+                <span id="highPriceSeason">--</span>
+            </p>
+            <p><strong>Low Price Season:</strong>
+                <span id="lowPriceSeason">--</span>
+            </p>
+            <p><strong>Seasonal Price Stability:</strong>
+                <span id="seasonalStability">--</span>
+            </p>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="output-box">
+            <h3>4. Crop Selection Advisory</h3>
+            <p><strong>Recommendation:</strong>
+                <span id="cropDecision">--</span>
+            </p>
+            <p><strong>Reason:</strong>
+                <span id="decisionExplanation">--</span>
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- JS -->
+
+<script src="js/dummy_data.js"></script>
+<script src="js/ui.js"></script>
+
+</body>
+</html>
